@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090909" />
+  <meta name="description" content="LSJ.AI builds intelligent websites, custom software and AI-powered business solutions that help organisations work smarter and grow." />
+  <title>LSJ.AI — Intelligent Solutions. Measurable Growth.</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090909;--panel:#111;--panel2:#151515;--line:rgba(255,255,255,.1);--muted:#a5a5a5;--text:#f5f3ee;--gold:#d6b36a;--gold2:#f0d99d;--max:1180px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    .announcement{border-bottom:1px solid var(--line);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#b9b9b9;text-align:center;padding:9px 16px}.announcement span{color:var(--gold)}
+    header{position:sticky;top:0;z-index:20;background:rgba(9,9,9,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.06em;font-size:25px}.brand-mark{width:31px;height:31px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-size:15px;transform:rotate(45deg)}.brand-mark span{transform:rotate(-45deg)}.brand small{display:block;font:500 8px "DM Sans";letter-spacing:.18em;color:#aaa;margin-top:-5px}.nav-links{display:flex;align-items:center;gap:30px;color:#c7c7c7;font-size:13px}.nav-links a:hover{color:var(--gold2)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 19px;border:1px solid var(--gold);color:#111;background:var(--gold);font-size:12px;font-weight:700;letter-spacing:.04em;transition:.25s}.nav-cta:hover,.btn:hover{background:var(--gold2);border-color:var(--gold2);transform:translateY(-2px)}.btn.secondary{background:transparent;color:var(--text);border-color:#555}.btn.secondary:hover{border-color:var(--gold);color:var(--gold2)}.menu-btn{display:none;background:none;border:1px solid var(--line);color:white;padding:9px 12px}
+    .hero{min-height:690px;display:flex;align-items:center;position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 78% 42%,rgba(190,148,67,.13),transparent 36%),linear-gradient(110deg,#090909 40%,#0d0c09)}.hero:after{content:"";position:absolute;right:-140px;top:70px;width:600px;height:600px;border:1px solid rgba(214,179,106,.15);border-radius:50%;box-shadow:0 0 0 55px rgba(214,179,106,.025),0 0 0 110px rgba(214,179,106,.018);pointer-events:none}.hero-inner{position:relative;z-index:1;padding:100px 0 112px;max-width:790px}.eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold);font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}.eyebrow:before{content:"";width:34px;height:1px;background:var(--gold)}h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.12;letter-spacing:-.045em;margin:0}h1{font-size:clamp(46px,7.3vw,88px);font-weight:600;margin:24px 0}.gold{color:var(--gold2)}.hero p{max-width:620px;color:#b9b9b9;font-size:17px;line-height:1.8}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:34px}.hero-note{margin-top:66px;display:flex;gap:34px;flex-wrap:wrap;color:#888;font-size:11px;letter-spacing:.11em;text-transform:uppercase}.hero-note strong{display:block;color:#e7e2d6;font-size:13px;letter-spacing:0;font-weight:600;margin-bottom:4px}
+    .section{padding:108px 0;border-bottom:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:35px;margin-bottom:48px}.section-head h2{font-size:clamp(34px,4.5vw,55px);max-width:620px;margin-top:16px}.section-head p{max-width:390px;color:var(--muted);margin:0}.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:start}.intro-grid h2{font-size:clamp(36px,4.5vw,58px);margin:18px 0 22px}.intro-grid p{color:var(--muted);max-width:600px}.intro-aside{border-left:1px solid var(--gold);padding:8px 0 8px 28px;color:#d5d0c6;font-family:Manrope;font-size:20px;line-height:1.55}.intro-aside small{display:block;color:var(--gold);font:600 10px "DM Sans";letter-spacing:.17em;text-transform:uppercase;margin-top:24px}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.service{background:linear-gradient(145deg,#141414,#0e0e0e);border:1px solid var(--line);padding:30px;min-height:270px;transition:.3s;position:relative;overflow:hidden}.service:hover{border-color:rgba(214,179,106,.55);transform:translateY(-5px)}.service-num{font-size:11px;color:var(--gold);letter-spacing:.15em}.service h3{font-size:22px;margin:35px 0 13px}.service p{color:var(--muted);font-size:14px;margin:0}.service .arrow{position:absolute;right:28px;top:26px;color:var(--gold);font-size:20px}
+    .statement{background:#111;padding:75px 0}.statement-inner{display:flex;justify-content:space-between;align-items:center;gap:40px}.statement h2{font-size:clamp(30px,4vw,48px);max-width:760px}.statement p{color:var(--muted);max-width:390px}
+    .solutions{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.solution{background:var(--bg);padding:30px}.solution h3{font-size:19px;margin:0 0 12px}.solution p{color:var(--muted);font-size:13px;margin:0}.solution .tag{color:var(--gold);font-size:10px;letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:19px}
+    .process{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.step{border-top:1px solid var(--gold);padding-top:18px}.step b{color:var(--gold);font-size:11px;letter-spacing:.12em}.step h3{font-size:16px;margin:18px 0 10px}.step p{color:var(--muted);font-size:12px;margin:0}
+    .about-band{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.about-band h2{font-size:clamp(35px,4vw,53px);margin:18px 0}.about-band p{color:var(--muted)}.principles{display:grid;gap:0}.principle{padding:21px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:42px 1fr;gap:15px}.principle span{color:var(--gold);font-size:12px}.principle h3{font-size:17px;margin-bottom:5px}.principle p{font-size:13px;margin:0}
+    .contact{background:radial-gradient(ellipse at 20% 30%,rgba(190,148,67,.1),transparent 45%),#101010}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:75px}.contact h2{font-size:clamp(38px,5vw,60px);margin:17px 0}.contact-copy p{color:var(--muted);max-width:420px}.contact-detail{margin-top:35px;display:grid;gap:17px;color:#d8d4ca;font-size:14px}.contact-detail span{color:var(--gold);display:block;font-size:10px;text-transform:uppercase;letter-spacing:.15em}.contact-form{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:grid;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:11px;color:#c6c0b4;letter-spacing:.08em;text-transform:uppercase}.field input,.field textarea,.field select{width:100%;background:#090909;border:1px solid #333;color:white;padding:14px 15px;outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--gold)}.field textarea{min-height:120px;resize:vertical}.form-note{font-size:11px;color:#858585;grid-column:1/-1;margin:0}.contact-form button{grid-column:1/-1;cursor:pointer;width:max-content}.form-status{grid-column:1/-1;color:var(--gold2);font-size:13px;min-height:20px}
+    footer{padding:38px 0;color:#858585;font-size:12px}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:25px}.footer-links{display:flex;gap:22px;flex-wrap:wrap}.footer-links a:hover{color:var(--gold)}.footer-brand{color:#e9e5dc;font-family:Manrope;font-weight:800;font-size:19px;letter-spacing:-.05em}.footer-brand span{color:var(--gold)}.top-link{color:var(--gold)}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:850px){.nav-links{gap:16px}.nav-links a{font-size:12px}.services{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:repeat(3,1fr)}.contact-grid{gap:35px}.section{padding:82px 0}}
+    @media(max-width:650px){.wrap{width:min(var(--max),calc(100% - 34px))}.announcement{font-size:9px}.nav{height:68px}.menu-btn{display:block}.nav-cta{display:none}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;padding:20px 24px 25px;background:#0b0b0b;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.nav-links.open{display:flex}.hero{min-height:640px}.hero-inner{padding:82px 0}.hero p{font-size:15px}.hero-note{gap:20px;margin-top:48px}.section-head,.statement-inner{display:block}.section-head p{margin-top:20px}.intro-grid,.about-band,.contact-grid{grid-template-columns:1fr;gap:35px}.services,.solutions{grid-template-columns:1fr}.service{min-height:220px}.process{grid-template-columns:repeat(2,1fr);row-gap:28px}.contact-form{grid-template-columns:1fr}.field.full,.form-note,.contact-form button,.form-status{grid-column:1}.statement .btn{margin-top:24px}.footer-inner{align-items:flex-start;flex-direction:column}.footer-links{gap:15px}.hero:after{right:-370px;opacity:.6}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="announcement"><span>LSJ.AI</span> &nbsp;·&nbsp; Intelligent solutions. Measurable growth.</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="LSJ.AI home"><div class="brand-mark"><span>L</span></div><div>LSJ.AI<small>WEB · AI · ADVERTISING · MARKETING</small></div></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#services">Services</a><a href="#solutions">Solutions</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="#contact">Start a conversation <span>↗</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap"><div class="hero-inner">
+        <div class="eyebrow">Technology & business solutions</div>
+        <h1>Make technology<br>work <span class="gold">for your business.</span></h1>
+        <p>We design intelligent digital experiences, custom software and AI-powered systems that help organisations operate smarter, serve customers better and move forward with confidence.</p>
+        <div class="hero-actions"><a class="btn" href="#contact">Discuss your project <span>↗</span></a><a class="btn secondary" href="#services">Explore our services</a></div>
+        <div class="hero-note"><div><strong>Built around your goals</strong>Solutions shaped by real needs</div><div><strong>Practical innovation</strong>Technology with a purpose</div><div><strong>End-to-end thinking</strong>From idea to implementation</div></div>
+      </div></div>
+    </section>
+
+    <section class="section">
+      <div class="wrap intro-grid reveal">
+        <div><div class="eyebrow">A smarter way forward</div><h2>Good technology should create <span class="gold">real progress.</span></h2><p>Every organisation has opportunities to work more efficiently, deliver better experiences and make more informed decisions. LSJ.AI helps turn those opportunities into practical digital solutions.</p><p>We bring together thoughtful design, modern software and applied artificial intelligence to solve business challenges—not add unnecessary complexity.</p></div>
+        <div class="intro-aside">“The right solution is not the most complicated one. It is the one that makes a meaningful difference.”<small>Our approach</small></div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="eyebrow">What we do</div><h2>Digital capability for the next stage of business.</h2></div><p>From a stronger online presence to connected business operations, we build solutions around the work that matters.</p></div>
+        <div class="services">
+          <article class="service reveal"><span class="service-num">01 / DIGITAL PRESENCE</span><span class="arrow">↗</span><h3>Website design & development</h3><p>Professional, responsive websites that communicate your value, strengthen credibility and make it easier for customers to take action.</p></article>
+          <article class="service reveal"><span class="service-num">02 / CUSTOM TECHNOLOGY</span><span class="arrow">↗</span><h3>Custom software solutions</h3><p>Purpose-built web applications and business platforms designed around your workflows, users and operational requirements.</p></article>
+          <article class="service reveal"><span class="service-num">03 / INTELLIGENT WORKFLOWS</span><span class="arrow">↗</span><h3>AI & business automation</h3><p>Practical automation that reduces repetitive work, connects processes and helps teams focus on higher-value tasks.</p></article>
+          <article class="service reveal"><span class="service-num">04 / CUSTOMER EXPERIENCE</span><span class="arrow">↗</span><h3>AI assistants & receptionists</h3><p>Intelligent customer-facing assistants that help businesses respond, organise enquiries and support everyday service operations.</p></article>
+          <article class="service reveal"><span class="service-num">05 / GROWTH</span><span class="arrow">↗</span><h3>Digital advertising & marketing</h3><p>Digital campaigns and marketing support designed to reach the right audience and turn attention into meaningful enquiries.</p></article>
+          <article class="service reveal"><span class="service-num">06 / BETTER DECISIONS</span><span class="arrow">↗</span><h3>Business intelligence</h3><p>Dashboards, reporting and connected information that make it easier to understand performance and act with clarity.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="statement"><div class="wrap statement-inner reveal"><h2>Less friction. Better experiences. <span class="gold">More room to grow.</span></h2><div><p>We start by understanding the challenge, then identify the simplest effective way technology can help.</p><a class="btn secondary" href="#contact">Tell us what you want to improve ↗</a></div></div></section>
+
+    <section class="section" id="solutions">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="eyebrow">Where we create value</div><h2>Solutions that adapt to your industry.</h2></div><p>Different industries have different demands. Our work is tailored to the processes, customers and goals of each organisation.</p></div>
+        <div class="solutions reveal">
+          <div class="solution"><span class="tag">01 / Logistics</span><h3>Logistics & transportation</h3><p>Operational visibility, shipment workflows, fleet coordination and business reporting.</p></div>
+          <div class="solution"><span class="tag">02 / Hospitality</span><h3>Restaurants & hospitality</h3><p>Digital ordering, customer engagement, reservations and smoother service operations.</p></div>
+          <div class="solution"><span class="tag">03 / Property</span><h3>Real estate</h3><p>Lead management, property enquiries, listing experiences and follow-up workflows.</p></div>
+          <div class="solution"><span class="tag">04 / Commerce</span><h3>Retail & commerce</h3><p>Customer-facing websites, inventory visibility and connected sales processes.</p></div>
+          <div class="solution"><span class="tag">05 / Professional services</span><h3>Service businesses</h3><p>Enquiry handling, appointment workflows, client portals and administrative automation.</p></div>
+          <div class="solution"><span class="tag">06 / Organisations</span><h3>Institutions & teams</h3><p>Information dashboards, reporting systems and internal workflow improvements.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="eyebrow">How we work</div><h2>A clear process. A solution built with purpose.</h2></div><p>Good implementation begins with listening and ends with a solution your team can confidently use.</p></div>
+        <div class="process">
+          <div class="step reveal"><b>01</b><h3>Discover</h3><p>Understand your goals, users and current challenges.</p></div>
+          <div class="step reveal"><b>02</b><h3>Define</h3><p>Agree on the scope, priorities and desired outcomes.</p></div>
+          <div class="step reveal"><b>03</b><h3>Design</h3><p>Shape an intuitive solution and practical experience.</p></div>
+          <div class="step reveal"><b>04</b><h3>Develop</h3><p>Build and configure the solution around your needs.</p></div>
+          <div class="step reveal"><b>05</b><h3>Validate</h3><p>Test key workflows and refine the experience.</p></div>
+          <div class="step reveal"><b>06</b><h3>Handover</h3><p>Deliver the agreed solution and support next steps.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap about-band">
+        <div class="reveal"><div class="eyebrow">About LSJ.AI</div><h2>Technology should serve <span class="gold">people and progress.</span></h2><p>LSJ.AI is a technology and business solutions agency focused on helping organisations make better use of digital tools. We combine strategy, design and implementation to create solutions that are useful, considered and aligned with business objectives.</p><p>Our work is guided by a simple belief: innovation matters most when it solves a real problem.</p></div>
+        <div class="principles reveal">
+          <div class="principle"><span>01</span><div><h3>Understand before building</h3><p>We take time to understand the problem before recommending technology.</p></div></div>
+          <div class="principle"><span>02</span><div><h3>Keep it practical</h3><p>We value clarity, usability and solutions that fit the way people work.</p></div></div>
+          <div class="principle"><span>03</span><div><h3>Build for the outcome</h3><p>Features and design decisions should support a clear business purpose.</p></div></div>
+          <div class="principle"><span>04</span><div><h3>Work collaboratively</h3><p>We believe the best results come from clear communication and shared priorities.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-copy reveal"><div class="eyebrow">Start a conversation</div><h2>What could work <span class="gold">better?</span></h2><p>Tell us what your business is working on, where you are facing friction or what you would like to build. We’ll use that context to start a focused conversation.</p>
+          <div class="contact-detail"><div><span>Email</span><a href="mailto:lumujoel11@gmail.com">lumujoel11@gmail.com</a></div><div><span>Phone / WhatsApp</span><a href="https://wa.me/256781912475" target="_blank" rel="noopener">+256 781 912 475</a></div><div><span>Based in</span>Uganda · Working with ambitious businesses</div></div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="field"><label for="name">Your name</label><input id="name" name="name" placeholder="Name" required></div>
+          <div class="field"><label for="company">Company</label><input id="company" name="company" placeholder="Company name"></div>
+          <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@company.com" required></div>
+          <div class="field"><label for="service">What do you need?</label><select id="service" name="service"><option>Website development</option><option>Custom software</option><option>AI automation</option><option>AI assistant / receptionist</option><option>Digital marketing</option><option>Business intelligence</option><option>Not sure yet</option></select></div>
+          <div class="field full"><label for="message">Tell us about your project</label><textarea id="message" name="message" placeholder="A little about your business, goals and what you would like to improve..." required></textarea></div>
+          <p class="form-note">This form opens your email application with your enquiry prepared. No information is stored on this website.</p>
+          <button class="btn" type="submit">Prepare enquiry <span>↗</span></button>
+          <div class="form-status" id="formStatus" role="status"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-inner"><div><div class="footer-brand">LSJ<span>.</span>AI</div><div>web · ai · advertising · marketing</div><div style="margin-top:12px">© <span id="year"></span> LSJ.AI. All rights reserved.</div></div><div class="footer-links"><a href="#services">Services</a><a href="#solutions">Solutions</a><a href="#about">About</a><a href="#contact">Contact</a><a class="top-link" href="#home">Back to top ↑</a></div></div></footer>
+
+  <script>
+    const menuBtn=document.getElementById('menuBtn'), navLinks=document.getElementById('navLinks');
+    menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
+    navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target);}}),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+    document.getElementById('contactForm').addEventListener('submit',e=>{
+      e.preventDefault();const f=new FormData(e.currentTarget);
+      const subject=encodeURIComponent('LSJ.AI website enquiry — '+(f.get('service')||'Project enquiry'));
+      const body=encodeURIComponent('Name: '+f.get('name')+'\nCompany: '+(f.get('company')||'Not provided')+'\nEmail: '+f.get('email')+'\nService: '+f.get('service')+'\n\nProject details:\n'+f.get('message'));
+      document.getElementById('formStatus').textContent='Opening your email application…';
+      window.location.href='mailto:lumujoel11@gmail.com?subject='+subject+'&body='+body;
+    });
+  </script>
+</body>
+</html>
